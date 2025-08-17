@@ -1,0 +1,1 @@
+package com.santasofia.model; public class Cliente { private int idCliente; private String nombre; public Cliente(){} public Cliente(int id,String n){idCliente=id;nombre=n;} public int getIdCliente(){return idCliente;} public void setIdCliente(int id){idCliente=id;} public String getNombre(){return nombre;} public void setNombre(String n){nombre=n;} }

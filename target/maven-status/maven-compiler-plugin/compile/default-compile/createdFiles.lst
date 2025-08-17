@@ -1,0 +1,12 @@
+com\santasofia\auth\LogoutServlet.class
+com\santasofia\dao\ClienteDAO.class
+com\santasofia\dao\ProductoDAO.class
+com\santasofia\model\Cliente.class
+com\santasofia\auth\RegisterServlet.class
+com\santasofia\filters\CharsetFilter.class
+com\santasofia\auth\LoginServlet.class
+com\santasofia\model\Pedido.class
+com\santasofia\dao\PedidoDAO.class
+com\santasofia\model\Producto.class
+com\santasofia\web\PedidoController.class
+com\santasofia\config\DB.class

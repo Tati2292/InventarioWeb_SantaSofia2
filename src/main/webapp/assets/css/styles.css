@@ -1,0 +1,16 @@
+
+:root{--brand-bg:#9ebdc2;--brand-primary:#2f6f73;--brand-accent:#c7d95b;--text:#1f2d2e;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:var(--brand-bg);color:var(--text)}
+.header{display:flex;justify-content:space-between;align-items:center;padding:16px;background:var(--brand-primary)}
+.logo{height:56px}.nav a{color:var(--white);margin-left:16px;text-decoration:none}
+.container{max-width:980px;margin:40px auto;padding:0 16px;text-align:center}
+.title{font-size:26px;line-height:1.35;margin:24px 0;color:var(--white);background:var(--brand-primary);padding:12px;border-radius:10px}
+.actions{display:flex;gap:16px;justify-content:center;margin-top:28px}
+.btn{padding:12px 18px;border-radius:10px;border:none;background:var(--brand-accent);color:#314c4e;text-decoration:none;display:inline-block;font-weight:600}
+.btn:hover{filter:brightness(1.03)}.btn.outline{background:transparent;color:var(--white);border:2px solid var(--white)}
+.form{max-width:520px;margin:30px auto;background:#fff;padding:20px;border-radius:12px;box-shadow:0 5px 18px rgba(0,0,0,.08)}
+.form h2{margin-top:0;color:var(--brand-primary)}.form label{display:block;margin:10px 0 6px}
+.form input,.form select{width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:8px}
+.table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
+.table th,.table td{padding:10px;border-bottom:1px solid #e5e7eb;text-align:left}
+.badge{padding:4px 8px;border-radius:999px;background:#eef6d1;color:#556b2f}
